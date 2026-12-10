@@ -63,7 +63,7 @@ def wrh5(h5_filename, x, y, z, f):
     h5file.create_dataset("Data", data=f)
 
     # Make sure the scales are desired by checking x type, which can
-    # be None or None converted by np.asarray (have to trap seperately)
+    # be None or None converted by np.asarray (have to trap separately)
     if x is None: 
         x = np.array([], dtype=f.dtype)
         y = np.array([], dtype=f.dtype)
